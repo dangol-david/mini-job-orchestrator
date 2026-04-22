@@ -40,4 +40,4 @@ This UI currently simulates interaction with the following backend API endpoints
 - **Routing**: View switching is currently handled by conditional rendering rather than a router like React Router. With another day, we would implement proper URL routing.
 
 
-![Mini Job Orchestrator Screenshot](."C:\Users\user\OneDrive\Desktop\1.png")
+
