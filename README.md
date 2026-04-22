@@ -34,4 +34,10 @@ This UI currently simulates interaction with the following backend API endpoints
 - **State Management**: We opted for simple React `useState` hooks. While perfect for a prototype, this will become difficult to maintain as complexity grows. With another day, we would migrate to `Context` or a library like Zustand.
 - **No Real API Integration**: We deliberately avoided fetching from a real backend. With another day, we would swap out the simulation loop for actual `fetch` calls against the FastAPI endpoints.
 - **Responsive Design**: The dashboard is optimized for desktop viewing. We skipped mobile-responsiveness to focus purely on the complex data-dense layouts.
-- **Routing**: View switching is currently handled by conditional rendering rather than a router like React Router. With another day, we would implement proper URL routing. -![Mini Job Orchestrator Screenshot](./1.png)
+
+- **Routing**: View switching is currently handled by conditional rendering rather than a router like React Router. With another day, we would implement proper URL routing. -!
+
+- **Routing**: View switching is currently handled by conditional rendering rather than a router like React Router. With another day, we would implement proper URL routing.
+
+[Mini Job Orchestrator Screenshot](./1.png)
+![Mini Job Orchestrator Screenshot](."C:\Users\user\OneDrive\Desktop\1.png")
